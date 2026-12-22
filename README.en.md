@@ -15,19 +15,19 @@ We walk the operation area by area, find what limits the result and decide with 
 
 <table>
   <tr>
-    <td width="44"><a href="https://adminerp.mx/"><img src="assets/products/admin-erp.svg" width="44" height="44" alt=""></a></td>
+    <td width="72"><a href="https://adminerp.mx/"><img src="assets/products/admin-erp.svg" width="44" height="44" alt=""></a></td>
     <td><b><a href="https://adminerp.mx/">Admin ERP</a></b><br>ERP for small and midsize businesses in Mexico: invoicing, point of sale, banking and inventory.<br><a href="https://adminerp.mx/">Web</a> · <a href="https://apps.apple.com/mx/app/admin-erp/id6826457096">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.isdelnorte.adminerp">Android</a></td>
   </tr>
   <tr>
-    <td width="44"><a href="https://vendeenruta.com/"><img src="assets/products/vende-en-ruta.svg" width="44" height="44" alt=""></a></td>
+    <td width="72"><a href="https://vendeenruta.com/"><img src="assets/products/vende-en-ruta.svg" width="44" height="44" alt=""></a></td>
     <td><b><a href="https://vendeenruta.com/">Vende en Ruta</a></b><br>Route sales for distributors: sell, deliver and collect from the phone, online or offline.<br><a href="https://vendeenruta.com/">Web</a> · <a href="https://apps.apple.com/mx/app/vende-en-ruta/id6792947708">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.vendeenruta.movil">Android</a></td>
   </tr>
   <tr>
-    <td width="44"><a href="https://misfinanzas.isdelnorte.com/"><img src="assets/products/mis-finanzas.svg" width="44" height="44" alt=""></a></td>
+    <td width="72"><a href="https://misfinanzas.isdelnorte.com/"><img src="assets/products/mis-finanzas.svg" width="44" height="44" alt=""></a></td>
     <td><b><a href="https://misfinanzas.isdelnorte.com/">Mis Finanzas IS</a></b><br>Personal finances, with an AI assistant that logs expenses from the chat.<br><a href="https://misfinanzas.isdelnorte.com/">Web</a> · <a href="https://apps.apple.com/mx/app/mis-finanzas-is/id6755738300">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.isdelnorte.app_finanzas_is_del_norte">Android</a></td>
   </tr>
   <tr>
-    <td width="44"><a href="https://desklot.com/"><img src="assets/products/desklot.png" width="44" height="44" alt=""></a></td>
+    <td width="72"><a href="https://desklot.com/"><img src="assets/products/desklot.png" width="44" height="44" alt=""></a></td>
     <td><b><a href="https://desklot.com/">Desklot</a></b><br>Mac app that sorts your desktop into boxes by what arrived together.<br><a href="https://desklot.com/">Mac</a></td>
   </tr>
 </table>

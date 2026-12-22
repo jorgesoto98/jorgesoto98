@@ -15,19 +15,19 @@ Recorremos la operación área por área, ubicamos lo que limita el resultado y 
 
 <table>
   <tr>
-    <td width="44"><a href="https://adminerp.mx/"><img src="assets/products/admin-erp.svg" width="44" height="44" alt=""></a></td>
+    <td width="72"><a href="https://adminerp.mx/"><img src="assets/products/admin-erp.svg" width="44" height="44" alt=""></a></td>
     <td><b><a href="https://adminerp.mx/">Admin ERP</a></b><br>ERP para pymes en México: facturación, punto de venta, bancos e inventario.<br><a href="https://adminerp.mx/">Web</a> · <a href="https://apps.apple.com/mx/app/admin-erp/id6826457096">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.isdelnorte.adminerp">Android</a></td>
   </tr>
   <tr>
-    <td width="44"><a href="https://vendeenruta.com/"><img src="assets/products/vende-en-ruta.svg" width="44" height="44" alt=""></a></td>
+    <td width="72"><a href="https://vendeenruta.com/"><img src="assets/products/vende-en-ruta.svg" width="44" height="44" alt=""></a></td>
     <td><b><a href="https://vendeenruta.com/">Vende en Ruta</a></b><br>Venta en ruta para distribuidoras: vende, entrega y cobra desde el teléfono, con o sin señal.<br><a href="https://vendeenruta.com/">Web</a> · <a href="https://apps.apple.com/mx/app/vende-en-ruta/id6792947708">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.vendeenruta.movil">Android</a></td>
   </tr>
   <tr>
-    <td width="44"><a href="https://misfinanzas.isdelnorte.com/"><img src="assets/products/mis-finanzas.svg" width="44" height="44" alt=""></a></td>
+    <td width="72"><a href="https://misfinanzas.isdelnorte.com/"><img src="assets/products/mis-finanzas.svg" width="44" height="44" alt=""></a></td>
     <td><b><a href="https://misfinanzas.isdelnorte.com/">Mis Finanzas IS</a></b><br>Finanzas personales, con un asistente de IA que registra gastos desde el chat.<br><a href="https://misfinanzas.isdelnorte.com/">Web</a> · <a href="https://apps.apple.com/mx/app/mis-finanzas-is/id6755738300">iOS</a> · <a href="https://play.google.com/store/apps/details?id=com.isdelnorte.app_finanzas_is_del_norte">Android</a></td>
   </tr>
   <tr>
-    <td width="44"><a href="https://desklot.com/es/"><img src="assets/products/desklot.png" width="44" height="44" alt=""></a></td>
+    <td width="72"><a href="https://desklot.com/es/"><img src="assets/products/desklot.png" width="44" height="44" alt=""></a></td>
     <td><b><a href="https://desklot.com/es/">Desklot</a></b><br>App para Mac que ordena el escritorio en cajas, según lo que llegó junto.<br><a href="https://desklot.com/es/">Mac</a></td>
   </tr>
 </table>
